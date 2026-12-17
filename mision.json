@@ -1,0 +1,45 @@
+{
+  "cohete": {
+    "masa_seca": 2000.0,
+    "combustible": 9000.0,
+    "empuje": 160000.0,
+    "consumo_combustible": 45.0,
+    "altitud": 0.0,
+    "velocidad": 0.0
+  },
+  "satelite": {
+    "capacidad_bateria": 15.0,
+    "bateria_actual": 4.5,
+    "potencia_solar": 9.5,
+    "consumo_base": 4.2,
+    "consumo_radio": 6.0
+  },
+  "enlace_rf": {
+    "frecuencia": 2200.0,
+    "pt": 30.0,
+    "ganancia_tx": 3.0,
+    "ruido_fondo": -112.0,
+    "umbral_snr": 4.0,
+    "umbral_qpsk": 8.0
+  },
+  "estacion_terrena": {
+    "nombre": "Estacion Terrena UAB",
+    "latitud": 41.5008,
+    "longitud": 2.1095,
+    "ganancia_antena": 18.0
+  },
+  "simulacion": {
+    "duracion_fase1_s": 240,
+    "dt_fase1_s": 1,
+    "velocidad_horizontal_km_s": 4.0,
+    "num_orbitas": 3,
+    "minutos_por_orbita": 90,
+    "minutos_eclipse": 35,
+    "altitud_orbita_km": 400.0,
+    "inicio_pasada_min": 65,
+    "fin_pasada_min": 77,
+    "paso_horizontal_pasada_km": 160.0,
+    "tasa_bpsk_mb_min": 2.0,
+    "tasa_qpsk_mb_min": 4.0
+  }
+}
